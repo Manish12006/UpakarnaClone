@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+.cart-main-head{
+    position: relative;
+    font-family: "Libre Baskerville", serif;
+    font-size: 44px;
+    line-height: 47.6665px;
+    letter-spacing: -1px;
+    font-weight: 400;
+    color: rgb(12, 27, 84);
+    top: 15px;
+   
+    
+}
+
+.cart-main-head1{
+    position: relative;
+    font-family: "Libre Baskerville", serif;
+    font-size: 44px;
+    line-height: 47.6665px;
+    letter-spacing: -1px;
+    font-weight: 400;
+    color: rgb(12, 27, 84);
+    top: 15px;
+    
+    
+}
+
+.cart-side-head{
+    position: relative;
+    font-family: "Crimson Text", serif;
+    font-size: 17px;
+    line-height: 29.4px;
+    font-weight: 400;
+    color: #0c1b54;
+}
+
+.cart-line-head{
+    position: relative;
+    height: 10px;
+    width: 400px;
+    background-color: #0c1b54;
+    border-radius: 10px;
+    left: 560px;
+    top:05px;
+
+}
+
+.cart-container{
+    position: relative;
+     
+    width: 1800px;
+    background-color: white;
+    left: -340px;
+}
+
+.cart-container-head{
+    background-color: white;
+    opacity: 80%;
+    position: relative;
+    height: 50px;
+    width: 500px;
+    left: 130px;
+}
+
+.cart-container-head{
+    position: relative;
+    display: flex;
+    gap: 350px;
+    font-family: "Crimson Text", serif;
+    line-height: 16.1334px;
+    letter-spacing: 1px;
+    color: #0c1b54;
+    font-weight: 600;
+
+}
+
+.cart-empty{
+    position: relative;
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    color: #0c1b54;
+    font-weight: 400;
+}
+
+.cart-container-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 850px;
+    padding: 10px;
+    border-bottom: 1px solid #dbdde5;
+    margin: 10px auto;
+    background-color: white; /* White background */
+    position: relative;
+    border-radius:5px ;
+}
+
+.cart-container-div:hover{
+    background-color: #f3f3f3;
+    cursor: pointer;
+}
+
+.cart-container-img {
+    width: 100px; /* Fixed width */
+    height: auto; /* Maintain aspect ratio */
+    object-fit: cover;
+    border-radius: 5px;
+    position: relative; /* Keeps relative positioning */
+}
+
+
+
+
+.cart-container-title {
+    font-family: "Crimson Text", serif;
+    font-size: 17px;
+    color: #0c1b54;
+    font-weight: 400;
+    flex: 2;
+    margin-left: 10px;
+    
+}
+
+.cart-container-price {
+    font-family: "Crimson Text", serif;
+    font-size: 17px;
+    color: #0c1b54;
+    font-weight: 400;
+    flex: 1;
+    text-align: center;
+}
+
+/* Quantity Box (Contains Minus, Number, Plus) */
+.cart-container-qty-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    border: 1px solid #dbdde5;
+    border-radius: 5px;
+    width: 90px;
+    height: 35px;
+    padding: 5px;
+    flex: 1;
+}
+
+/* Minus Button */
+.cart-container-qty-minus {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #0c1b54;
+    cursor: pointer;
+    padding: 5px;
+}
+
+/* Quantity Number */
+.cart-container-qty-num {
+    font-size: 17px;
+    color: #0c1b54;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Plus Button */
+.cart-container-qty-plus {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #0c1b54;
+    cursor: pointer;
+    padding: 5px;
+}
+
+/* Remove Button */
+.cart-container-remove {
+    background: none;
+    border: none;
+    color: #0c1b54;
+    text-decoration: underline;
+    font-family: "Crimson Text", serif;
+    cursor: pointer;
+    font-size: 14px;
+    flex: 1;
+    text-align: center;
+}
+
+/* Total Price */
+.cart-container-div-price {
+    font-family: "Crimson Text", serif;
+    color: #0c1b54;
+    font-size: 17px;
+    font-weight: 400;
+    flex: 1;
+    text-align: right;
+}
+
+.cart-container-calc-div{
+    position: absolute;
+    background-color: #F7F7F7;
+    width: 390px;
+    height: 380px;
+    left: 1020px;
+    bottom:0px;
+    top: 480px;
+}
+
+.cart-container-calc-input{
+    height: 76px;
+    width: 316px;
+    position: relative;
+    bottom: 70px;
+}
+
+.cart-container-calc-cost{
+    position: relative;
+    display: flex;
+    font-family: "Libre Baskerville", serif;
+    gap: 175px;
+    left: 30px;
+    line-height: 19.5555px;
+    font-size: 19px;
+    font-weight: 700;
+    color: #0c1b54;
+}
+
+.cart-container-calc-shipping{
+    position: relative;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    font-weight: 400;
+    color: #0c1b54;
+    font-size: 17px;
+    bottom: 40px;
+    left: -30px;
+    opacity: 80%;
+
+}
+
+.cart-container-calc-order{
+    position: relative;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    font-weight: 400;
+    color: #0c1b54;
+    font-size: 17px;
+    bottom: 40px;
+    left: -30px;
+    opacity: 80%;
+    text-decoration: underline;
+    bottom: 60px;
+    left: -110px;
+}
+
+.cart-container-calc-checkout{
+    height: 50px;
+    width: 316px;
+    position: relative;
+    top: -50px;
+    border: none;
+    background-color: #0c1b54;
+    color: white;
+    line-height: 52px;
+    letter-spacing: 2px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: "Crimson Text",serif;
+    cursor: pointer;
+    
+}
+
+.search-input{
+    position: relative;
+    padding: 30px;
+    width: 350px;
+    font-family: "Crimson Text", serif;
+font-size: 17px;
+border-radius: 5px;
+background-color: white;
+color: black;
+
+}
+
+.search-text{
+    position: relative;
+    font-family: "Crimson Text", serif;
+    color: #0c1b54;
+    font-size: 19px;
+}
+

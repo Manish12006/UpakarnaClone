@@ -1,0 +1,154 @@
+body {
+    background-color: #FFFEFE;
+    color: black;
+}
+
+.product-img-slider-main {
+    width: 500px;  
+    margin: auto;  
+    position: relative;
+    left: -300px;
+    
+}
+
+.slider-image {
+    width: 500px;  
+    height: auto;  
+    object-fit: cover; 
+    border-radius: 10px; 
+    position: relative;
+}
+
+.product-desc-div{
+    position: relative;
+    background-color: transparent;
+    
+    height: 400px;
+    width: 580px;
+    left: 850px;
+    bottom: 550px;
+}
+
+.product-desc-title{
+    position: relative;
+    font-size: 32px;
+    font-family: "Libre Baskerville", serif;
+    line-height: 35.5555px;
+    color: #0c1b54;
+    letter-spacing: -0.8px;
+    font-weight: 400;
+    
+    text-align: left;
+}
+
+.product-desc-price{
+    position: relative;
+    font-size: 24px;
+    font-family: "Crimson Text", serif;
+    line-height: 41.5999px;
+    color: #0c1b54;
+    letter-spacing: -0.8px;
+    font-weight: 400;
+    left: -215px;
+    bottom: 35px;
+}
+.product-desc-hr1{
+    position: relative;
+   bottom: 50px;
+   
+}
+
+
+
+.product-desc-radiomain {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px; 
+    align-items: center; 
+    justify-content: start; 
+}
+
+.product-desc-ATC{
+    position: relative;
+    height: 50px;
+    width: 100%;
+    background-color: #0B184F;
+    color: white;
+    outline: none;
+    font-family: "Crimson Text",serif;
+    font-size: 15px;
+    line-height: 52px;
+    letter-spacing:2px;
+    font-weight: 600;
+    cursor: pointer;
+    top:100px;
+}
+.product-desc-ATC:hover{
+    background-color: #082184;
+}
+
+.product-attributes{
+    position: relative;
+    height: 20px;
+    right: 410px;
+    bottom: 50px;
+    height: 100%;
+    
+    transform: scale(0.55);
+}
+
+.product-detail-div{
+    position: relative;
+    background-color: transparent;
+    height: inherit;
+    height: 100%;
+    width: 1100px;
+    right: 380px;
+    top: 300px;
+    height: 100%;
+
+}
+
+.product-detail-desc{
+    position: relative;
+    right: 500px;
+    color: #0c1b54;
+    font-family: "Crimson Text",serif;
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-size: 12px;
+    line-height:14.7692px;
+    
+}
+
+.product-detail-desc-line{
+    position: relative;
+    height: 4px;
+    width: 95px;
+    background-color: #082184;
+}
+
+.product-detail-question{
+    position: relative;
+    color: #0c1b54;
+    line-height:29.4666px;
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    font-weight: 600;
+    text-align: left;
+}
+
+.product-detail-answer{
+    position: relative;
+    color: #0c1b54;
+    line-height:25.7833px;
+    font-size:14.875px;
+    font-family: "Crimson Text", serif;
+    font-weight:400;
+    line-height:25.7833px;
+    word-wrap: break-word;
+    white-space: normal; 
+    overflow-wrap: break-word; 
+    max-width: 100%;
+    text-align: left;
+}

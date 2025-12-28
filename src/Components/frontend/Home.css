@@ -1,0 +1,2517 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+body{
+  scroll-behavior: smooth;
+}
+.whatsapplogo{
+    position: fixed;
+    height: 90px;
+    top:585px;
+    left: 15px;
+    opacity: 100%;
+    z-index: 1000;
+
+
+}
+
+.whatsapplogo2{
+    position: fixed;
+    height: 125px;
+    top:595px;
+    left: 1415px;
+    opacity: 100%;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+.whatsappmodalmodal {
+    position: fixed;
+    z-index: 999;
+    height: 262px;
+    width: 341px;
+    background-color: black;
+    top: 392px;
+    left: 1169px;
+    border-radius: 10px;
+    border: 2px solid white;
+}
+
+.whitecolorinmodal{
+    position: fixed;
+    z-index: 999;
+    height: 131px;
+    width: 341px;
+    background-color: rgb(255, 255, 255);
+    top: 525px;
+    left: 1169px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: 2px solid white;
+
+}
+
+.whitehalfmodal{
+    position: fixed;
+    z-index: 1002;
+    height: 131px;
+    width: 310px;
+    background-color: rgb(255, 255, 255);
+    top: 460px;
+    left: 1185px;
+    border-radius: 10px;
+    
+    border: 2px solid white;
+}
+
+
+.slidermain{
+    position: absolute;
+    height: 575px;
+    background-color: white;
+    width: 1519px;
+    top:211px;
+    
+}
+
+.categoriesmain{
+    position: absolute;
+    height: 337px;
+    background-color: #FFFEFE;
+    width: 1519px;
+    top:786px;
+}
+
+.viewallcategory{
+    position: absolute;
+    height: 708px;
+    background-color: #ffffff;
+    top:1123px;
+    width: 1519px;
+}
+.spottedon{
+    position: absolute;
+    height: 583px;
+    background-color: brown;
+    width: 1519px;
+    top:1831px;
+}
+.testimonials{
+    position: absolute;
+    background-color: #ffffff;
+    width: 1519px;
+    height: 831px;
+    top:1815px;
+}
+
+.reviewpages{
+    position: absolute;
+    background-color: #ffffff;
+    width: 1519px;
+    height: 1400px;
+    top:2646px;
+
+}
+
+.freeshipping{
+    position: absolute;
+    width: 1519px;
+    height: 255px;
+    background-color: #ffffff;
+    top:3446px;
+
+
+}
+
+.advideo{
+    position: absolute;
+    width: 1519px;
+    height: 607px;
+    background-color: #ffffff;
+    top:3701px;
+    
+}
+body {
+padding-top: 211px;
+}
+
+.navbar{
+  position: fixed;
+  height: 211px;
+  width: 1550px;
+  background-color: rgb(13,26,84);
+  z-index: 1010;
+  top: 0px;
+  
+
+}
+.footer{
+    position: relative;
+    width: 1519px;
+    height: 557px;
+    background-color: rgb(13,26,84);
+    
+    margin-top: 20px;
+}
+
+.footer1{
+  position: relative;
+  width: 1519px;
+  height: 557px;
+  background-color: rgb(13,26,84);
+  top:4075px;
+  margin-top: 20px;
+}
+
+.textchat{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    left: 15px;
+    font-size: 16px;
+    top: 10px;
+}
+
+.textzoko{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: rgb(175, 175, 175);
+    left: 100px;
+    font-size: 12px;
+    top:70px;
+
+}
+.texthelp{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: rgb(117, 117, 117);
+    top: 10px;
+    left: 15px;
+    font-size: 16px;
+}
+
+.whatsappbox{
+    background-color: rgb(255, 255, 255);
+    width: 250px;
+    height: 50px;
+    position: absolute;
+    border-radius: 10px;
+    left: 30px;
+    top:70px;
+    
+
+}
+
+.whatsapplogoinmodal{
+    position: absolute;
+    height: 60px;
+    right: 195px;
+    top: -05px;
+    
+}
+
+.whatsapptextinmodal{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    font-size: 15px;
+    left: 57px;
+    cursor: pointer;
+}
+
+.xmarkmodal{
+    position: absolute;
+    filter: invert();
+    width: 15px;
+    left: 300px;
+    top: 27px;
+    cursor: pointer;
+}
+
+.chevronrightmodal{
+    position: absolute;
+    
+    width: 7px;
+    left: 230px;
+    top: 19px;
+    cursor: pointer;
+}
+
+.banglescircleimg{
+    position: absolute;
+    left: 05px;
+    top: 35px;
+    height: 220px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.banglescircletxt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    top: 250px;
+    left: 125px;
+}
+
+.banglescircleimg:hover{
+    transform: scale(1.05);
+}
+
+.earringscircleimg{
+    position: absolute;
+    left: 250px;
+    top: 35px;
+    height: 220px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.earringscircleimg:hover{
+    transform: scale(1.05);
+}
+
+.earringscircletxt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    top: 250px;
+    left: 365px;
+}
+
+.ringscircleimg{
+    position: absolute;
+    left: 490px;
+    top: 35px;
+    height: 220px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.ringscircleimg:hover{
+    transform: scale(1.05);
+}
+
+.ringscircletxt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    top: 250px;
+    left: 615px;
+}
+
+.watchaccesoriescircleimg{
+    position: absolute;
+    left: 730px;
+    top: 35px;
+    height: 220px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.watchaccesoriescircleimg:hover{
+    transform: scale(1.05);
+}
+
+.watchaccesoriescircletxt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    top: 250px;
+    left: 840px;
+}
+
+.necklacescircleimg{
+    position: absolute;
+    left: 970px;
+    top: 35px;
+    height: 220px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.necklacescircleimg:hover{
+    transform: scale(1.05);
+}
+
+.necklacecircletxt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    top: 250px;
+    left: 1080px;
+}
+
+.braceletscircleimg{
+    position: absolute;
+    left: 1210px;
+    top: 35px;
+    height: 220px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.braceletscircleimg:hover{
+    transform: scale(1.05);
+}
+
+.braceletscircletxt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    top: 250px;
+    left: 1320px;
+}
+
+.classiccollectionimg{
+    position: absolute;
+    width: 1540px;
+    left: -21px;
+    z-index: 100;
+    top: 5px;
+    
+}
+
+.categorybutton1{
+    position: absolute;
+    z-index: 1001;
+    height: 3px;
+    left:570px;
+    top: 525px;
+    cursor: pointer;
+    width: 70px;
+    border: none;
+    
+    
+}
+
+.categorybutton2{
+    position: absolute;
+    z-index: 1001;
+    height: 3px;
+    left:660px;
+    top: 525px;
+    cursor: pointer;
+    width: 70px;
+    border: none;
+    
+    
+}
+
+.categorybutton3{
+    position: absolute;
+    z-index: 1001;
+    height: 3px;
+    left:750px;
+    top: 525px;
+    cursor: pointer;
+    width: 70px;
+    
+    border: none;
+    
+    
+}
+
+.categorybutton4{
+    position: absolute;
+    z-index: 1001;
+    height: 3px;
+    left:850px;
+    top: 525px;
+    cursor: pointer;
+    width: 70px;
+    
+    border: none;
+    
+    
+}
+
+.CCmodaldiv{
+    position: absolute;
+    top:205px;
+    
+}
+
+.hrlinenavbar{
+    width: 1435px;
+    position: absolute;
+    left: 40px;
+    top: 139px;
+    opacity: 20%;
+}
+
+.nav-trending-txt {
+    font-size: 17px;
+    font-family: cursive;
+    font-style: italic;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 120px;
+    cursor: pointer;
+}
+
+.nav-trending-txt::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-trending-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-trending-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+.nav-trending-img{
+    position: absolute;
+    width: 63px;
+    top: 140px;
+    left: 180px;
+}
+
+.nav-gifts-txt {
+    font-size: 17px;
+    font-family: cursive;
+    font-style: italic;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 275px;
+    cursor: pointer;
+}
+
+.nav-gifts-txt::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-gifts-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-gifts-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+.nav-gifts-img{
+    position: absolute;
+    width: 63px;
+    top: 140px;
+    left: 305px;
+}
+
+.nav-gif-img{
+    position: absolute;
+    width:300px;
+    top: 20px;
+    left: 610px;
+    cursor: pointer;
+}
+
+.nav-bestseller-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 400px;
+    cursor: pointer;
+}
+
+.nav-bestseller-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-bestseller-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-bestseller-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+.nav-earrings-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 530px;
+    cursor: pointer;
+}
+
+.nav-earrings-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-earrings-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-earrings-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+
+.nav-rings-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 640px;
+    cursor: pointer;
+}
+
+.nav-rings-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-rings-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-rings-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+
+.nav-bangles-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 720px;
+    cursor: pointer;
+}
+
+.nav-bangles-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-bangles-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-bangles-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+
+.nav-necklaces-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 825px;
+    cursor: pointer;
+}
+
+.nav-necklaces-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-necklaces-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-necklaces-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+
+.nav-watchaccesories-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 950px;
+    cursor: pointer;
+}
+
+.nav-watchaccesories-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-watchaccesories-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-watchaccesories-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+.nav-bracelet-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: #ffffff;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 1145px;
+    cursor: pointer;
+}
+
+.nav-bracelet-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-bracelet-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-bracelet-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+
+.nav-clearancesale-txt {
+    font-size: 17px;
+    font-family: "Crimson Text", serif;
+    line-height: 29.4666px;
+    color: gold;
+    font-weight: lighter;
+    position: absolute;
+    top: 143px;
+    left: 1260px;
+    cursor: pointer;
+}
+
+.nav-clearancesale-txt::after {
+    content: "";
+    position: absolute;
+    top: 27px;
+    height: 1.5px;
+    width: 100%;
+    left: 0;
+    background-color: gold;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.2s ease-in-out, transform-origin 0s 0.3s;
+}
+
+.nav-clearancesale-txt:hover::after {
+    transform: scaleX(1); 
+    transform-origin: right; 
+}
+
+.nav-clearancesale-txt:not(:hover)::after {
+    transform: scaleX(0); 
+    transform-origin: left; 
+}
+
+
+.nav-search-input::placeholder {
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    opacity: 80%;
+  }
+  
+
+.nav-search-input{
+    position: absolute;
+    left: 70px;
+    top: 65px;
+    width: 270px;
+    border: none;
+    background-color: #0D1A54;
+    color: white;
+    outline: none;
+    
+}
+
+.nav-search-img{
+    position: absolute;
+    width: 17px;
+    top: 92px;
+    left: 43px;
+    filter: invert();
+    opacity: 80%;
+    cursor: pointer;
+}
+
+.nav-heart-img{
+    position: absolute;
+    width: 25px;
+    top: 60px;
+    left: 1368px;
+    filter: invert();
+    opacity: 80%;
+    
+}
+
+.nav-user-img{
+    position: absolute;
+    width: 18px;
+    top: 65px;
+    left: 1415px;
+    filter: invert();
+    opacity: 80%;
+}
+
+.nav-cart-img{
+    position: absolute;
+    width: 65px;
+    top: 56px;
+    left: 1432px;
+    cursor: pointer;
+    
+    
+}
+
+@keyframes slideInLeftToRight {
+    from {
+      transform: translateX(-100%); 
+      
+    }
+    to {
+      transform: translateX(0); 
+      
+    }
+  }
+
+
+.searchdivnew{
+  position: fixed;
+  background-color: #ffffff;
+  width: 500px;
+  height: 100%;
+  z-index: 2000;
+  animation: slideInLeftToRight 0.5s ease-in-out ;
+}
+
+.nav-searchmodal-img{
+    position: absolute;
+    width: 20px;
+    top:40px;
+    left: 40px;
+    opacity: 80%;
+}
+
+.nav-search-input-modal::placeholder {
+    font-family: "Crimson Text", serif;
+    color: black;
+    font-size: 17px;
+    opacity: 80%;
+  }
+
+  .nav-search-input-modal1{
+    background-color: white;
+    position: relative;
+    height: 5px;
+    outline: none;
+    left: -25px;
+    top:20px;
+    width: 250px;
+    color: black;
+  }
+
+.nav-search-input-modal{
+    position: absolute;
+    left: 70px;
+    top: 50px;
+    width: 270px;
+    border: none;
+    
+    color: black;
+    outline-offset: 6px;
+    padding-left: 5px;
+}
+
+.nav-xmark-img{
+    position: absolute;
+    width: 20px;
+    top:38px;
+    left: 440px;
+    opacity: 70%;
+    cursor: pointer;
+}
+
+.nav-bestseller-menu {
+    opacity: 0; 
+    visibility: hidden; 
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    top: 212px;
+    height: 400px;
+    transition: opacity 0.3s ease, visibility 0.3s ease; 
+    z-index: 1000;
+  }
+  
+  .nav-bestseller-container:hover .nav-bestseller-menu{
+    opacity: 1; 
+    visibility: visible; 
+  }
+
+  .nav-bs-shopall-txt{
+    position: absolute;
+    left: 230px;
+    font-size: 12px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 40px;
+    color: #0D1A54;
+
+  }
+
+  .nav-bs-bangles-txt{
+    position: absolute;
+    left: 230px;
+    font-size: 17px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 70px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+  .nav-bs-bangles-txt:hover{
+    color: #5163a9;
+  }
+
+  .nav-bs-rings-txt{
+    position: absolute;
+    left: 450px;
+    font-size: 17px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 70px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+  .nav-bs-rings-txt:hover{
+    color: #5163a9;
+  }
+
+  .nav-bs-earrings-txt{
+    position: absolute;
+    left: 230px;
+    font-size: 17px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 110px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+  .nav-bs-earrings-txt:hover{
+    color: #5163a9;
+  }
+
+  .nav-bs-bracelets-txt{
+    position: absolute;
+    left: 450px;
+    font-size: 17px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 110px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+  .nav-bs-bracelets-txt:hover{
+    color: #5163a9;
+  }
+
+  .nav-bs-watchacc-txt{
+    position: absolute;
+    left: 230px;
+    font-size: 17px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 150px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+  .nav-bs-watchacc-txt:hover{
+    color: #5163a9;
+  }
+
+  .nav-bs-necklaces-txt{
+    position: absolute;
+    left: 450px;
+    font-size: 17px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 150px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+  .nav-bs-necklaces-txt:hover{
+    color: #5163a9;
+  }
+
+  .nav-bs-bangle-img{
+    position: absolute;
+    width: 250px;
+    top: 50px;
+    left: 620px;
+    cursor: pointer;
+  }
+
+  .nav-bs-CEEB-txt{
+    position: absolute;
+    left: 660px;
+    font-size: 15px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 300px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+
+  .nav-bs-hoops-img{
+    position: absolute;
+    width: 250px;
+    top: 50px;
+    left: 900px;
+    cursor: pointer;
+  }
+  .nav-bs-ESEE-img{
+    position: absolute;
+    width: 250px;
+    top: 50px;
+    left: 1180px;
+    cursor: pointer;
+  }
+
+  .nav-bs-BBCH-txt{
+    position: absolute;
+    left: 950px;
+    font-size: 15px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 300px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+
+  .nav-bs-ESEE-txt{
+    position: absolute;
+    left: 1210px;
+    font-size: 15px;
+    line-height: 29.466px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 300px;
+    font-weight: 400;
+    color: #0c1b54;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+  }
+
+  .nav-bs-shopall-txt2{
+    position: absolute;
+    left: 450px;
+    font-size: 12px;
+    font-family: "Crimson text", sans-serif;
+    letter-spacing: 1px;
+    top: 40px;
+    color: #0D1A54;
+
+  }
+
+  .tm-mainhead{
+    font-family: "Roboto", sans-serif;
+    letter-spacing: 4px;
+    font-size: 30px;
+    color: #0D1B55;
+
+  }
+
+  .test-maindiv{
+    position:absolute;
+    background-color: #ffffff;
+    height: 89%;
+    width: 100%;
+  }
+
+  .test-videodiv1{
+    position: absolute;
+    background-color: #0D1B55;
+    height: 640px;
+    width: 328px;
+    left:20px;
+  }
+
+  .test-videodiv2{
+    position: absolute;
+    background-color: #0D1B55;
+    height: 640px;
+    width: 328px;
+    left:400px;
+  }
+  .test-videodiv3{
+    position: absolute;
+    background-color: #0D1B55;
+    height: 640px;
+    width: 328px;
+    left:790px;
+  }
+
+  .test-videodiv4{
+    position: absolute;
+    background-color: #0D1B55;
+    height: 640px;
+    width: 328px;
+    left:1170px;
+  }
+
+  .test-video1-style{
+    position: absolute;
+    left: 0px;
+    top:-18px;
+  }
+
+  .test-video1-txt{
+    color: white;
+    position: absolute;
+    bottom: -10px;
+    left: 120px;
+    font-family: "Roboto", sans-serif;
+    letter-spacing: 1px;
+    font-weight: 300;
+    cursor: pointer;
+  }
+
+  .fs-freeshipping-div{
+    position: absolute;
+    width: 500px;
+    
+    width: 100;
+    
+    
+    
+  }
+
+  .fs-freeshipping-img{
+    position: absolute;
+    width: 180px;
+    left: 220px;
+    top: 10px;
+    
+  }
+
+  .fs-freeshipping-txt{
+    position: absolute;
+    font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+    color: #0C1A55;
+    left: 210px;
+    top: 160px;
+  }
+
+  .fs-cod-div{
+    position: absolute;
+    width: 500px;
+    
+    width: 100;
+    left: 290px;
+    
+    
+  }
+
+  .fs-cod-img{
+    position: absolute;
+    width: 180px;
+    left: 220px;
+    top: 10px;
+    
+  }
+
+  .fs-cod-txt{
+    position: absolute;
+    font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+    color: #0C1A55;
+    left: 230px;
+    top: 160px;
+  }
+
+
+  .fs-qty-div{
+    position: absolute;
+    width: 500px;
+    
+    width: 100;
+    left: 560px;
+    
+    
+  }
+
+  .fs-qty-img{
+    position: absolute;
+    width: 180px;
+    left: 240px;
+    top: 10px;
+    
+  }
+
+  .fs-qty-txt{
+    position: absolute;
+    font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+    color: #0C1A55;
+    left: 230px;
+    top: 160px;
+  }
+
+
+  .fs-support-div{
+    position: absolute;
+    width: 500px;
+    
+    width: 100;
+    left: 860px;
+    
+    
+  }
+
+  .fs-support-img{
+    position: absolute;
+    width: 180px;
+    left: 240px;
+    top: 10px;
+    
+  }
+
+  .fs-support-txt{
+    position: absolute;
+    font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+    color: #0C1A55;
+    left: 240px;
+    top: 160px;
+  }
+
+  .freeshipping {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 1s ease, transform 1s ease;
+  }
+  
+  
+  .freeshipping.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .advideo-video{
+    position: absolute;
+    left: 0px;
+    top: 40px;
+    
+  }
+
+  .ft-upakarna-gif{
+    position: absolute;
+    left: 30px;
+    width: 280px;
+    top: 70px;
+  }
+
+  .ft-about-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 12px;
+    top: 63px;
+    left: 340px;
+    letter-spacing: 1px;
+  }
+
+  .ft-about-txt-para{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 88px;
+    left: 340px;
+    
+    text-align: left;
+    line-height: 29.4666px;
+  }
+
+  .ft-member-txt-para{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 88px;
+    left: 860px;
+    
+    text-align: left;
+    line-height: 29.4666px;
+  }
+
+  .ft-member-email{
+    position: absolute;
+    left: 860px;
+    top: 200px;
+    width: 280px;
+    height: 40px;
+    background-color: #0D1A54;
+    border: 2px white solid;
+    border-radius: 5px;
+    color:  white;
+    font-size: 15px;
+  }
+
+
+
+  .ft-links-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 12px;
+    top: 63px;
+    left: 660px;
+    letter-spacing: 1px;
+  }
+
+  .ft-member-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 12px;
+    top: 63px;
+    left: 860px;
+    letter-spacing: 1px;
+  }
+  
+  .ft-follow-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 12px;
+    top: 63px;
+    left: 1200px;
+    letter-spacing: 1px;
+  }
+
+  .ftlinks-order-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 100px;
+    left: 660px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .ftlinks-ship-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 150px;
+    left: 660px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .ftlinks-return-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 200px;
+    left: 660px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .ftlinks-terms-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 250px;
+    left: 660px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .ftlinks-privacy-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 300px;
+    left: 660px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .ftlinks-contact-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 350px;
+    left: 660px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .ftlinks-faq-txt{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: white;
+    font-size: 17px;
+    top: 400px;
+    left: 660px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .rp-mainhead{
+    position: absolute;
+    font-family: "Roboto", sans-serif;
+    color: #0D1A54;
+    font-size: 28px;
+    left: 55px;
+
+  }
+
+  .rp-select{
+    position: absolute;
+    height: 30px;
+    width: 150px;
+    left: 60px;
+    top:80px;
+    
+    color: black;
+  }
+
+  .rp-maindiv{
+    position: absolute;
+    height: 100px;
+    width: 1519px ;
+    top:150px;
+    height: 1200px;
+    background-color: #FFFEFE;
+  }
+
+  .rp-review-1{
+    position: absolute;
+    background-color: #FFFEFE;
+    height: 482px;
+    width: 345px;
+    left: 60px;
+    border-radius: 10px;
+    transition: box-shadow 0.5s ease-in-out;
+    box-shadow: 0.3px 0.3px 5px 0px grey;
+    
+  }
+
+  .rp-review-1:hover{
+    box-shadow: 0.5px 1px 5px 0px black;
+  }
+
+  .rp-review1-img{
+    position: absolute;
+    left: 17px;
+    width: 310px;
+    border-radius: 5px;
+  }
+
+  .rp-5star-img{
+    position: absolute;
+    width: 150px;
+    left: -10px;
+    top: 325px;
+  }
+
+  .rp-review1-date{
+    color: black;
+    position: absolute;
+    bottom: 90px;
+    left: 250px;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    cursor: pointer;
+  }
+
+  .rp-review1-name{
+    color: black;
+    position: absolute;
+    bottom: 50px;
+    left: 15px;
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .rp-review1-content{
+    color: black;
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    cursor: pointer;
+    opacity: 80%;
+
+  }
+
+
+
+
+  .rp-review-2{
+    position: absolute;
+    background-color: #FFFEFE;
+    height: 380px;
+    width: 345px;
+    left: 420px;
+    border-radius: 10px;
+    transition: box-shadow 0.5s ease-in-out;
+    box-shadow: 0.3px 0.3px 5px 0px grey;
+    
+  }
+  .rp-review-2:hover{
+    box-shadow: 0.5px 1px 5px 0px black;
+  }
+
+  .rp-5star2-img{
+    position: absolute;
+    width: 150px;
+    left: -10px;
+    top: 215px;
+  }
+
+  .rp-review2-date{
+    color: black;
+    position: absolute;
+    bottom: 90px;
+    left: 250px;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    cursor: pointer;
+  }
+
+  .rp-review2-name{
+    color: black;
+    position: absolute;
+    bottom: 50px;
+    left: 15px;
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .rp-review2-content{
+    color: black;
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    cursor: pointer;
+    opacity: 80%;
+
+  }
+
+  .rp-review-3{
+    position: absolute;
+    background-color: #FFFEFE;
+    height: 430px;
+    width: 345px;
+    left: 780px;
+    border-radius: 10px;
+    transition: box-shadow 0.5s ease-in-out;
+    box-shadow: 0.3px 0.3px 5px 0px grey;
+    
+  }
+  .rp-review-3:hover{
+    box-shadow: 0.5px 1px 5px 0px black;
+  }
+
+  .rp-5star3-img{
+    position: absolute;
+    width: 150px;
+    left: -10px;
+    top: 275px;
+  }
+
+  .rp-review3-date{
+    color: black;
+    position: absolute;
+    bottom: 90px;
+    left: 250px;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    cursor: pointer;
+  }
+
+  .rp-review3-name{
+    color: black;
+    position: absolute;
+    bottom: 50px;
+    left: 15px;
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .rp-review3-content{
+    color: black;
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    cursor: pointer;
+    opacity: 80%;
+    text-align: left;
+
+  }
+
+  .vac-buttons-div{
+    position: absolute;
+    left: 450px;
+  }
+
+
+  .vac-hoops-but{
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    cursor: pointer;
+    left: 70px;
+    border: none;
+    background-color: white;
+    font-family: "Crimson Text", serif;
+    font-size: 15px;
+    font-weight: 600;
+    
+  }
+
+  .vac-hoops-but:hover{
+    background-color: #0C1B54;
+    color: white;
+    border-radius: 5px;
+  }
+  .vac-bangles-but{
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    cursor: pointer;
+    left: 180px;
+    border: none;
+    background-color: white;
+    font-family: "Crimson Text", serif;
+    font-size: 15px;
+    font-weight: 600;
+    
+  }
+
+  .vac-bangles-but:hover{
+    background-color: #0C1B54;
+    color: white;
+    border-radius: 5px;
+  }
+
+  .vac-mangalsutra-but{
+    position: absolute;
+    width: 120px;
+    height: 50px;
+    cursor: pointer;
+    left: 290px;
+    border: none;
+    background-color: white;
+    font-family: "Crimson Text", serif;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .vac-mangalsutra-but:hover{
+    background-color: #0C1B54;
+    color: white;
+    border-radius: 5px;
+  }
+  .vac-eye-but{
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    cursor: pointer;
+    left: 440px;
+    border: none;
+    background-color: white;
+    font-family: "Crimson Text", serif;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .vac-eye-but:hover{
+    background-color: #0C1B54;
+    color: white;
+    border-radius: 5px;
+  }
+
+  .viewcategory1{
+    position: absolute;
+    height: 660px;
+    width: 100%;
+    background-color: #ffffff;
+    top: 50px;
+  }
+
+  .viewcategory2{
+    position: absolute;
+    height: 660px;
+    width: 100%;
+    background-color: #ffffff;
+    top: 50px;
+  }
+
+  .viewcategory3{
+    position: absolute;
+    height: 660px;
+    width: 100%;
+    background-color: #ffffff;
+    top: 50px;
+  }
+
+  .viewcategory4{
+    position: absolute;
+    height: 660px;
+    width: 100%;
+    background-color: #ffffff;
+    top: 50px;
+  }
+
+  
+
+  .vac-cloud-chld{
+    position: absolute;
+    height: 330px;
+    width: 330px;
+    background-color: transparent;
+    left: 430px;
+    top:50px;
+  }
+
+  .vac-zenith-chld{
+    position: absolute;
+    height: 330px;
+    width: 330px;
+    background-color: transparent;
+    left: 790px;
+    top:50px;
+  }
+
+  .vac-round-chld{
+    position: absolute;
+    height: 330px;
+    width: 330px;
+    background-color: transparent;
+    left: 1150px;
+    top:50px;
+  }
+
+  .vac-divine-img{
+    position: absolute;
+    width: 330px;
+    left: 0;
+    cursor: pointer;
+    
+  }
+
+  
+
+  
+
+  
+
+  .vac-cloud-img{
+    position: absolute;
+    width: 330px;
+    left: 0;
+    cursor: pointer;
+  }
+
+  .vac-zenith-img{
+    position: absolute;
+    width: 330px;
+    left: 0;
+    cursor: pointer;
+  }
+
+  .vac-round-img{
+    position: absolute;
+    width: 330px;
+    left: 0;
+    cursor: pointer;
+  }
+
+  .vac-divine-chld{
+    position: absolute;
+    height: 330px;
+    width: 330px;
+    background-color: transparent;
+    left: 70px;
+    top:50px;
+    
+
+  }
+
+  .vac-divine-chld:hover{
+    transform: translateY(0px);
+  }
+
+  .vac-divine-btn{
+    position: absolute;
+    left: 50px;
+    top: 250px;
+    width: 230px;
+    height: 50px;
+    font-family: "Crimson Text", serif;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;   
+    transition: background-color 0.3s , transform 0.5s ;
+  }
+
+  .vac-divine-btn:hover{
+    
+    background-color: rgb(209, 209, 209);
+    bottom: 50%;
+  }
+
+  .vac-cloud-btn{
+    position: absolute;
+    left: 50px;
+    top: 250px;
+    width: 230px;
+    height: 50px;
+    font-family: "Crimson Text", serif;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;   
+    transition: background-color 0.3s , transform 0.5s ;
+  }
+
+  .vac-cloud-btn:hover{
+    
+    background-color: rgb(209, 209, 209);
+    bottom: 50%;
+  }
+
+
+  .vac-zenith-btn{
+    position: absolute;
+    left: 50px;
+    top: 250px;
+    width: 230px;
+    height: 50px;
+    font-family: "Crimson Text", serif;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;   
+    transition: background-color 0.3s , transform 0.5s ;
+  }
+
+  .vac-zenith-btn:hover{
+    
+    background-color: rgb(209, 209, 209);
+    bottom: 50%;
+  }
+
+  .vac-round-btn{
+    position: absolute;
+    left: 50px;
+    top: 250px;
+    width: 230px;
+    height: 50px;
+    font-family: "Crimson Text", serif;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;   
+    transition: background-color 0.3s , transform 0.5s ;
+  }
+
+  .vac-round-btn:hover{
+    
+    background-color: rgb(209, 209, 209);
+    bottom: 50%;
+  }
+
+  .vac-divine-lwlogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 60px;
+    cursor: pointer;
+  }
+
+  .vac-divine-wplogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 105px;
+    cursor: pointer;
+  }
+
+  .vac-divine-mslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 150px;
+    cursor: pointer;
+  }
+
+  .vac-divine-bslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 195px;
+    cursor: pointer;
+  }
+
+  .vac-divine-slogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 245px;
+    cursor: pointer;
+  }
+
+  .vac-divine-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 115px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-classic-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 95px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-stackable-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 85px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-stabbed-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 110px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-diamond-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 10px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-diamond-price{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 435px;
+    left: 110px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-evileye-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 70px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-onkar-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 60px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+
+
+
+  .vac-divine-price{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 410px;
+    left: 110px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+
+
+  .vac-cloud-lwlogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 60px;
+    cursor: pointer;
+  }
+
+  .vac-cloud-wplogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 105px;
+    cursor: pointer;
+  }
+
+  .vac-cloud-mslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 150px;
+    cursor: pointer;
+  }
+
+  .vac-cloud-bslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 195px;
+    cursor: pointer;
+  }
+
+  .vac-cloud-slogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 245px;
+    cursor: pointer;
+  }
+
+  .vac-cloud-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 80px;
+    font-size: 18px;
+    font-weight: 200;
+
+
+  }
+  .vac-cloud-price{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 410px;
+    left: 110px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+
+  .vac-zenith-lwlogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 60px;
+    cursor: pointer;
+  }
+
+  .vac-zenith-wplogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 105px;
+    cursor: pointer;
+  }
+
+  .vac-zenith-mslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 150px;
+    cursor: pointer;
+  }
+
+  .vac-zenith-bslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 195px;
+    cursor: pointer;
+  }
+
+  .vac-zenith-slogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 245px;
+    cursor: pointer;
+  }
+
+  .vac-zenith-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 90px;
+    font-size: 18px;
+    font-weight: 200;
+
+
+  }
+  .vac-personalized-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 10px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-zenith-price{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 410px;
+    left: 110px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+
+  .vac-round-lwlogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 60px;
+    cursor: pointer;
+  }
+
+  .vac-round-wplogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 105px;
+    cursor: pointer;
+  }
+
+  .vac-round-mslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 150px;
+    cursor: pointer;
+  }
+
+  .vac-round-bslogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 195px;
+    cursor: pointer;
+  }
+
+  .vac-round-slogo{
+    position: absolute;
+    width: 40px;
+    top:345px;
+    left: 245px;
+    cursor: pointer;
+  }
+
+  .vac-round-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 90px;
+    font-size: 18px;
+    font-weight: 200;
+
+
+  }
+  .vac-eyeshaped-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 50px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-rounddiamond-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 40px;
+    font-size: 18px;
+    font-weight: 200;
+
+
+  }
+
+  .vac-classicEE-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 85px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+
+  .vac-roundEEWC-name{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 380px;
+    left: 70px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .vac-round-price{
+    position: absolute;
+    font-family: "Crimson Text", serif;
+    color: #0C1A55;
+    top: 410px;
+    left: 110px;
+    font-size: 18px;
+    font-weight: 200;
+  }
+
+  
+ .vac-viewall-btn{
+  position: absolute;
+  height: 50px;
+  width: 150px;
+  top: 550px;
+  left: 700px;
+  border: none;
+  background-color: #0C1B54;
+  color: white;
+  font-family: "Crimson Text", serif;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 1px;
+  cursor: pointer;
+ }
+
+
+ .ft-follow-fb-div{
+  position: absolute;
+  border: 1px white solid;
+  height: 50px;
+  width: 50px;
+  right: 265px;
+  top:120px;
+  cursor: pointer;
+  
+ }
+
+ .ft-facebook-logo{
+  position: absolute;
+  height: 20px;
+  top: 15px;
+  filter: invert();
+  left: 15px;
+ }
+ 
+
+ .ft-follow-th-div{
+  position: absolute;
+  border: 1px white solid;
+  height: 50px;
+  width: 50px;
+  right: 215px;
+  top:120px;
+  cursor: pointer;
+ }
+
+ .ft-threads-logo{
+  position: absolute;
+  height: 20px;
+  top: 15px;
+  filter: invert();
+  left: 15px;
+ }
+
+ .ft-insta-logo{
+  position: absolute;
+  height: 20px;
+  top: 15px;
+  filter: invert();
+  left: 15px;
+ }
+
+ .ft-pinterest-logo{
+  position: absolute;
+  height: 20px;
+  top: 15px;
+  filter: invert();
+  left: 15px;
+ }
+
+ .ft-yt-logo{
+  position: absolute;
+  height: 20px;
+  top: 15px;
+  filter: invert();
+  left: 15px;
+ }
+
+ .ft-follow-insta-div{
+  position: absolute;
+  border: 1px white solid;
+  height: 50px;
+  width: 50px;
+  right: 165px;
+  top:120px;
+  cursor: pointer;
+ }
+
+ .ft-follow-pinterest-div{
+  position: absolute;
+  border: 1px white solid;
+  height: 50px;
+  width: 50px;
+  right: 115px;
+  top:120px;
+  cursor: pointer;
+ }
+
+ 
+
+ .ft-follow-yt-div{
+  position: absolute;
+  border: 1px white solid;
+  height: 50px;
+  width: 50px;
+  right: 65px;
+  top:120px;
+  cursor: pointer;
+ }
+
+ .nav-item-count{
+  position: absolute;
+  color: #0C1A55;
+  font-size: 15px;
+  top: 30px;
+  right: 68px;
+  z-index: 1000;
+
+ }
+  
+ .header-search-main {
+  position: absolute;  
+  top: 100px;  
+  left: 50%;  
+  transform: translateX(-50%); 
+  
+  width: 475px;  
+  max-height: 610px; 
+  
+  overflow-y: auto;  
+  overflow-x: hidden; 
+  
+  background-color: white; 
+  border: 1px solid #ddd;  
+  border-radius: 5px;  
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); 
+  padding: 10px;
+  z-index: 999; 
+
+  
+  scrollbar-width: thin; 
+  scrollbar-color: #888 #f0f0f0;
+}
+  
+
+  
+
+
+
+
+
+
+
+
